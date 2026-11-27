@@ -1,0 +1,19 @@
+{
+  "chapterId": 2,
+  "subchapterId": 999111,
+  "nodeId": 999111,
+  "type": "STAGE_NODE",
+  "relatedData": {
+    "chapterId": 2,
+    "subchapterId": 0,
+    "nodeId": 0
+  },
+  "uiConfig": {
+    "customChapterText": "RIZZ",
+    "chapterTagIconType": "ZAMN",
+    "region": "p",
+    "mapAreaId": 101,
+    "timeLine": "PLAYGROUND",
+    "illustId": "story-id_E041X"
+  }
+}

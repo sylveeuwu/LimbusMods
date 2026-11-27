@@ -1,0 +1,54 @@
+{
+  "dataList": [
+    {
+      "id": 1347,
+      "hp": 999999,
+      "speedMin": 1,
+      "speedMax": 1,
+      "defenseLevel": 60,
+      "slashResist": 1.0,
+      "pierceResist": 1.0,
+      "bluntResist": 1.0,
+      "attributeResistList": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "partList": [
+        {
+          "id": 1,
+          "hp": 999999,
+          "defenseLevel": 60,
+          "slashResist": 1.0,
+          "pierceResist": 1.0,
+          "bluntResist": 1.0,
+          "attributeResistList": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "slotCount": 1
+        }
+      ],
+      "patternList": [
+        {
+          "patternID": 1,
+          "skillList": [
+            {
+              "skillID": 10001,
+              "partID": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

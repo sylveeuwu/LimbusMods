@@ -1,0 +1,22 @@
+﻿{
+    "chapterId":  2,
+    "subchapterId":  69001,
+    "nodeId":  69001,
+    "storyIdInTheaterData":  0,
+    "isUnlockByUnlockCode":  false,
+    "unlockCode":  101,
+    "relatedData":  {
+                        "chapterId":  2,
+                        "subchapterId":  0,
+                        "nodeId":  0
+                    },
+    "uiConfig":  {
+                     "customChapterText":  "Custom 9-49 (12P)",
+                     "chapterTagIconType":  "BATTLE",
+                     "region":  "p",
+                     "mapAreaId":  101,
+                     "timeLine":  "PLAYGROUND",
+                     "illustId":  "story-id_E041X"
+                 },
+    "type":  "STAGE_NODE"
+}

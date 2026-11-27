@@ -1,0 +1,646 @@
+﻿{
+    "list":  [
+                 {
+                     "id":  133707,
+                     "skillTier":  3,
+                     "skillType":  "SKILL",
+                     "skillData":  [
+                                       {
+                                           "attributeType":  "CRIMSON",
+                                           "atkType":  "HIT",
+                                           "defType":  "ATTACK",
+                                           "targetNum":  1,
+                                           "canDuel":  true,
+                                           "canChangeTarget":  true,
+                                           "skillLevelCorrection":  6,
+                                           "defaultValue":  3,
+                                           "abilityScriptList":  [
+                                                                     {
+                                                                         "scriptName":  "GiveBuffOnUse",
+                                                                         "buffData":  {
+                                                                                          "buffKeyword":  "Hope",
+                                                                                          "target":  "Self",
+                                                                                          "stack":  1,
+                                                                                          "turn":  1,
+                                                                                          "activeRound":  0
+                                                                                      }
+                                                                     },
+                                                                     {
+                                                                         "scriptName":  "GainFinalPowerOnUse",
+                                                                         "value":  2
+                                                                     },
+                                                                     {
+                                                                         "scriptName":  "GainCoinPowerOnUse",
+                                                                         "value":  2
+                                                                     },
+                                                                     {
+                                                                         "scriptName":  "GiveMpDmgOnEndSkillSelf15"
+                                                                     },
+                                                                     "Modular/TIMING:BeforeAttack/dmgmult(20)/"
+                                                                 ],
+                                           "coinList":  [
+                                                            {
+                                                                "operatorType":  "ADD",
+                                                                "scale":  3,
+                                                                "abilityScriptList":  [
+                                                                                          {
+                                                                                              "scriptName":  "SuperCoin"
+                                                                                          }
+                                                                                      ]
+                                                            },
+                                                            {
+                                                                "operatorType":  "ADD",
+                                                                "scale":  3,
+                                                                "abilityScriptList":  [
+                                                                                          {
+                                                                                              "scriptName":  "SuperCoin"
+                                                                                          }
+                                                                                      ]
+                                                            },
+                                                            {
+                                                                "operatorType":  "ADD",
+                                                                "scale":  3,
+                                                                "abilityScriptList":  [
+                                                                                          {
+                                                                                              "scriptName":  "SuperCoin"
+                                                                                          }
+                                                                                      ]
+                                                            },
+                                                            {
+                                                                "operatorType":  "ADD",
+                                                                "scale":  3,
+                                                                "abilityScriptList":  [
+                                                                                          {
+                                                                                              "scriptName":  "SuperCoin"
+                                                                                          }
+                                                                                      ]
+                                                            },
+                                                            {
+                                                                "operatorType":  "ADD",
+                                                                "scale":  3,
+                                                                "abilityScriptList":  [
+                                                                                          {
+                                                                                              "scriptName":  "SuperCoin"
+                                                                                          },
+                                                                                          "Modular/TIMING:AfterAttack/healsp(Self,-15)/VALUE_1:getbuff(Self,Hope,stack)/VALUE_2:0/IF(VALUE_1\u003eVALUE_2):healsp(Self,-20)/"
+                                                                                      ]
+                                                            }
+                                                        ],
+                                           "iconID":  40001107,
+                                           "skillMotion":  "S5",
+                                           "viewType":  "BATTLE",
+                                           "parryingCloseType":  "NEAR",
+                                           "skillTargetType":  "RANDOM",
+                                           "canTeamKill":  false
+                                       }
+                                   ]
+                 },
+                 {
+                     "id":  6900101,
+                     "textID":  6900101,
+                     "skillTier":  3,
+                     "skillData":  [
+                                       {
+                                           "actionScript":  "",
+                                           "iconID":  "132509",
+                                           "gaksungLevel":  1,
+                                           "informationID":  -1,
+                                           "attributeType":  "CRIMSON",
+                                           "atkType":  "HIT",
+                                           "defType":  "ATTACK",
+                                           "skillMotion":  "S5",
+                                           "viewType":  "BATTLE",
+                                           "parryingCloseType":  "NEAR",
+                                           "canDuel":  true,
+                                           "canChangeTarget":  true,
+                                           "targetNum":  1,
+                                           "defaultValue":  3,
+                                           "abilityScriptList":  [
+                                                                     {
+                                                                         "scriptName":  "132509SuperMultipiler_power2_coin2_mpdmg20",
+                                                                         "value":  0.20000000298023225,
+                                                                         "turnLimit":  0,
+                                                                         "buffData":  {
+                                                                                          "buffKeyword":  "",
+                                                                                          "target":  "",
+                                                                                          "buffOwner":  "",
+                                                                                          "stack":  0,
+                                                                                          "turn":  0,
+                                                                                          "activeRound":  0,
+                                                                                          "value":  0.0,
+                                                                                          "limit":  0
+                                                                                      },
+                                                                         "conditionalData":  {
+                                                                                                 "category":  "",
+                                                                                                 "value":  "",
+                                                                                                 "conditionBuffData":  {
+                                                                                                                           "buffKeyword":  "",
+                                                                                                                           "target":  "",
+                                                                                                                           "buffOwner":  "",
+                                                                                                                           "stack":  0,
+                                                                                                                           "turn":  0,
+                                                                                                                           "activeRound":  0,
+                                                                                                                           "value":  0.0,
+                                                                                                                           "limit":  0
+                                                                                                                       },
+                                                                                                 "type":  "",
+                                                                                                 "resultValue":  "",
+                                                                                                 "resultBuffData":  {
+                                                                                                                        "buffKeyword":  "",
+                                                                                                                        "target":  "",
+                                                                                                                        "buffOwner":  "",
+                                                                                                                        "stack":  0,
+                                                                                                                        "turn":  0,
+                                                                                                                        "activeRound":  0,
+                                                                                                                        "value":  0.0,
+                                                                                                                        "limit":  0
+                                                                                                                    }
+                                                                                             }
+                                                                     },
+                                                                     {
+                                                                         "scriptName":  "GiveMpDmgOnEndSkillSelf15",
+                                                                         "value":  0.0,
+                                                                         "turnLimit":  0,
+                                                                         "buffData":  {
+                                                                                          "buffKeyword":  "",
+                                                                                          "target":  "",
+                                                                                          "buffOwner":  "",
+                                                                                          "stack":  0,
+                                                                                          "turn":  0,
+                                                                                          "activeRound":  0,
+                                                                                          "value":  0.0,
+                                                                                          "limit":  0
+                                                                                      },
+                                                                         "conditionalData":  {
+                                                                                                 "category":  "",
+                                                                                                 "value":  "",
+                                                                                                 "conditionBuffData":  {
+                                                                                                                           "buffKeyword":  "",
+                                                                                                                           "target":  "",
+                                                                                                                           "buffOwner":  "",
+                                                                                                                           "stack":  0,
+                                                                                                                           "turn":  0,
+                                                                                                                           "activeRound":  0,
+                                                                                                                           "value":  0.0,
+                                                                                                                           "limit":  0
+                                                                                                                       },
+                                                                                                 "type":  "",
+                                                                                                 "resultValue":  "",
+                                                                                                 "resultBuffData":  {
+                                                                                                                        "buffKeyword":  "",
+                                                                                                                        "target":  "",
+                                                                                                                        "buffOwner":  "",
+                                                                                                                        "stack":  0,
+                                                                                                                        "turn":  0,
+                                                                                                                        "activeRound":  0,
+                                                                                                                        "value":  0.0,
+                                                                                                                        "limit":  0
+                                                                                                                    }
+                                                                                             }
+                                                                     },
+                                                                     {
+                                                                         "scriptName":  "EmptyBody",
+                                                                         "value":  0.0,
+                                                                         "turnLimit":  0,
+                                                                         "buffData":  {
+                                                                                          "buffKeyword":  "",
+                                                                                          "target":  "",
+                                                                                          "buffOwner":  "",
+                                                                                          "stack":  0,
+                                                                                          "turn":  0,
+                                                                                          "activeRound":  0,
+                                                                                          "value":  0.0,
+                                                                                          "limit":  0
+                                                                                      },
+                                                                         "conditionalData":  {
+                                                                                                 "category":  "",
+                                                                                                 "value":  "",
+                                                                                                 "conditionBuffData":  {
+                                                                                                                           "buffKeyword":  "",
+                                                                                                                           "target":  "",
+                                                                                                                           "buffOwner":  "",
+                                                                                                                           "stack":  0,
+                                                                                                                           "turn":  0,
+                                                                                                                           "activeRound":  0,
+                                                                                                                           "value":  0.0,
+                                                                                                                           "limit":  0
+                                                                                                                       },
+                                                                                                 "type":  "",
+                                                                                                 "resultValue":  "",
+                                                                                                 "resultBuffData":  {
+                                                                                                                        "buffKeyword":  "",
+                                                                                                                        "target":  "",
+                                                                                                                        "buffOwner":  "",
+                                                                                                                        "stack":  0,
+                                                                                                                        "turn":  0,
+                                                                                                                        "activeRound":  0,
+                                                                                                                        "value":  0.0,
+                                                                                                                        "limit":  0
+                                                                                                                    }
+                                                                                             }
+                                                                     }
+                                                                 ],
+                                           "mpUsage":  -1,
+                                           "skillLevelCorrection":  6,
+                                           "range":  -1.0,
+                                           "arearange":  -1.0,
+                                           "isRandomAreaAttack":  false,
+                                           "isManyCoinSkill":  false,
+                                           "specialDuelIndex":  -1,
+                                           "skillTargetType":  "RANDOM",
+                                           "canTeamKill":  false,
+                                           "coinList":  [
+                                                            {
+                                                                "operatorType":  "ADD",
+                                                                "color":  "GREY",
+                                                                "grade":  2,
+                                                                "abilityScriptList":  [
+                                                                                          {
+                                                                                              "scriptName":  "SuperCoin",
+                                                                                              "value":  0.0,
+                                                                                              "turnLimit":  0,
+                                                                                              "buffData":  {
+                                                                                                               "buffKeyword":  "",
+                                                                                                               "target":  "",
+                                                                                                               "buffOwner":  "",
+                                                                                                               "stack":  0,
+                                                                                                               "turn":  0,
+                                                                                                               "activeRound":  0,
+                                                                                                               "value":  0.0,
+                                                                                                               "limit":  0
+                                                                                                           },
+                                                                                              "conditionalData":  {
+                                                                                                                      "category":  "",
+                                                                                                                      "value":  "",
+                                                                                                                      "conditionBuffData":  {
+                                                                                                                                                "buffKeyword":  "",
+                                                                                                                                                "target":  "",
+                                                                                                                                                "buffOwner":  "",
+                                                                                                                                                "stack":  0,
+                                                                                                                                                "turn":  0,
+                                                                                                                                                "activeRound":  0,
+                                                                                                                                                "value":  0.0,
+                                                                                                                                                "limit":  0
+                                                                                                                                            },
+                                                                                                                      "type":  "",
+                                                                                                                      "resultValue":  "",
+                                                                                                                      "resultBuffData":  {
+                                                                                                                                             "buffKeyword":  "",
+                                                                                                                                             "target":  "",
+                                                                                                                                             "buffOwner":  "",
+                                                                                                                                             "stack":  0,
+                                                                                                                                             "turn":  0,
+                                                                                                                                             "activeRound":  0,
+                                                                                                                                             "value":  0.0,
+                                                                                                                                             "limit":  0
+                                                                                                                                         }
+                                                                                                                  }
+                                                                                          }
+                                                                                      ],
+                                                                "scale":  3,
+                                                                "prob":  0.5,
+                                                                "actionIndex":  -1,
+                                                                "cutsceneStart":  false
+                                                            },
+                                                            {
+                                                                "operatorType":  "ADD",
+                                                                "color":  "GREY",
+                                                                "grade":  2,
+                                                                "abilityScriptList":  [
+                                                                                          {
+                                                                                              "scriptName":  "SuperCoin",
+                                                                                              "value":  0.0,
+                                                                                              "turnLimit":  0,
+                                                                                              "buffData":  {
+                                                                                                               "buffKeyword":  "",
+                                                                                                               "target":  "",
+                                                                                                               "buffOwner":  "",
+                                                                                                               "stack":  0,
+                                                                                                               "turn":  0,
+                                                                                                               "activeRound":  0,
+                                                                                                               "value":  0.0,
+                                                                                                               "limit":  0
+                                                                                                           },
+                                                                                              "conditionalData":  {
+                                                                                                                      "category":  "",
+                                                                                                                      "value":  "",
+                                                                                                                      "conditionBuffData":  {
+                                                                                                                                                "buffKeyword":  "",
+                                                                                                                                                "target":  "",
+                                                                                                                                                "buffOwner":  "",
+                                                                                                                                                "stack":  0,
+                                                                                                                                                "turn":  0,
+                                                                                                                                                "activeRound":  0,
+                                                                                                                                                "value":  0.0,
+                                                                                                                                                "limit":  0
+                                                                                                                                            },
+                                                                                                                      "type":  "",
+                                                                                                                      "resultValue":  "",
+                                                                                                                      "resultBuffData":  {
+                                                                                                                                             "buffKeyword":  "",
+                                                                                                                                             "target":  "",
+                                                                                                                                             "buffOwner":  "",
+                                                                                                                                             "stack":  0,
+                                                                                                                                             "turn":  0,
+                                                                                                                                             "activeRound":  0,
+                                                                                                                                             "value":  0.0,
+                                                                                                                                             "limit":  0
+                                                                                                                                         }
+                                                                                                                  }
+                                                                                          }
+                                                                                      ],
+                                                                "scale":  3,
+                                                                "prob":  0.5,
+                                                                "actionIndex":  -1,
+                                                                "cutsceneStart":  false
+                                                            },
+                                                            {
+                                                                "operatorType":  "ADD",
+                                                                "color":  "GREY",
+                                                                "grade":  2,
+                                                                "abilityScriptList":  [
+                                                                                          {
+                                                                                              "scriptName":  "SuperCoin",
+                                                                                              "value":  0.0,
+                                                                                              "turnLimit":  0,
+                                                                                              "buffData":  {
+                                                                                                               "buffKeyword":  "",
+                                                                                                               "target":  "",
+                                                                                                               "buffOwner":  "",
+                                                                                                               "stack":  0,
+                                                                                                               "turn":  0,
+                                                                                                               "activeRound":  0,
+                                                                                                               "value":  0.0,
+                                                                                                               "limit":  0
+                                                                                                           },
+                                                                                              "conditionalData":  {
+                                                                                                                      "category":  "",
+                                                                                                                      "value":  "",
+                                                                                                                      "conditionBuffData":  {
+                                                                                                                                                "buffKeyword":  "",
+                                                                                                                                                "target":  "",
+                                                                                                                                                "buffOwner":  "",
+                                                                                                                                                "stack":  0,
+                                                                                                                                                "turn":  0,
+                                                                                                                                                "activeRound":  0,
+                                                                                                                                                "value":  0.0,
+                                                                                                                                                "limit":  0
+                                                                                                                                            },
+                                                                                                                      "type":  "",
+                                                                                                                      "resultValue":  "",
+                                                                                                                      "resultBuffData":  {
+                                                                                                                                             "buffKeyword":  "",
+                                                                                                                                             "target":  "",
+                                                                                                                                             "buffOwner":  "",
+                                                                                                                                             "stack":  0,
+                                                                                                                                             "turn":  0,
+                                                                                                                                             "activeRound":  0,
+                                                                                                                                             "value":  0.0,
+                                                                                                                                             "limit":  0
+                                                                                                                                         }
+                                                                                                                  }
+                                                                                          }
+                                                                                      ],
+                                                                "scale":  3,
+                                                                "prob":  0.5,
+                                                                "actionIndex":  -1,
+                                                                "cutsceneStart":  false
+                                                            },
+                                                            {
+                                                                "operatorType":  "ADD",
+                                                                "color":  "GREY",
+                                                                "grade":  2,
+                                                                "abilityScriptList":  [
+                                                                                          {
+                                                                                              "scriptName":  "SuperCoin",
+                                                                                              "value":  0.0,
+                                                                                              "turnLimit":  0,
+                                                                                              "buffData":  {
+                                                                                                               "buffKeyword":  "",
+                                                                                                               "target":  "",
+                                                                                                               "buffOwner":  "",
+                                                                                                               "stack":  0,
+                                                                                                               "turn":  0,
+                                                                                                               "activeRound":  0,
+                                                                                                               "value":  0.0,
+                                                                                                               "limit":  0
+                                                                                                           },
+                                                                                              "conditionalData":  {
+                                                                                                                      "category":  "",
+                                                                                                                      "value":  "",
+                                                                                                                      "conditionBuffData":  {
+                                                                                                                                                "buffKeyword":  "",
+                                                                                                                                                "target":  "",
+                                                                                                                                                "buffOwner":  "",
+                                                                                                                                                "stack":  0,
+                                                                                                                                                "turn":  0,
+                                                                                                                                                "activeRound":  0,
+                                                                                                                                                "value":  0.0,
+                                                                                                                                                "limit":  0
+                                                                                                                                            },
+                                                                                                                      "type":  "",
+                                                                                                                      "resultValue":  "",
+                                                                                                                      "resultBuffData":  {
+                                                                                                                                             "buffKeyword":  "",
+                                                                                                                                             "target":  "",
+                                                                                                                                             "buffOwner":  "",
+                                                                                                                                             "stack":  0,
+                                                                                                                                             "turn":  0,
+                                                                                                                                             "activeRound":  0,
+                                                                                                                                             "value":  0.0,
+                                                                                                                                             "limit":  0
+                                                                                                                                         }
+                                                                                                                  }
+                                                                                          }
+                                                                                      ],
+                                                                "scale":  3,
+                                                                "prob":  0.5,
+                                                                "actionIndex":  -1,
+                                                                "cutsceneStart":  false
+                                                            },
+                                                            {
+                                                                "operatorType":  "ADD",
+                                                                "color":  "GREY",
+                                                                "grade":  2,
+                                                                "abilityScriptList":  [
+                                                                                          {
+                                                                                              "scriptName":  "SuperCoin",
+                                                                                              "value":  0.0,
+                                                                                              "turnLimit":  0,
+                                                                                              "buffData":  {
+                                                                                                               "buffKeyword":  "",
+                                                                                                               "target":  "",
+                                                                                                               "buffOwner":  "",
+                                                                                                               "stack":  0,
+                                                                                                               "turn":  0,
+                                                                                                               "activeRound":  0,
+                                                                                                               "value":  0.0,
+                                                                                                               "limit":  0
+                                                                                                           },
+                                                                                              "conditionalData":  {
+                                                                                                                      "category":  "",
+                                                                                                                      "value":  "",
+                                                                                                                      "conditionBuffData":  {
+                                                                                                                                                "buffKeyword":  "",
+                                                                                                                                                "target":  "",
+                                                                                                                                                "buffOwner":  "",
+                                                                                                                                                "stack":  0,
+                                                                                                                                                "turn":  0,
+                                                                                                                                                "activeRound":  0,
+                                                                                                                                                "value":  0.0,
+                                                                                                                                                "limit":  0
+                                                                                                                                            },
+                                                                                                                      "type":  "",
+                                                                                                                      "resultValue":  "",
+                                                                                                                      "resultBuffData":  {
+                                                                                                                                             "buffKeyword":  "",
+                                                                                                                                             "target":  "",
+                                                                                                                                             "buffOwner":  "",
+                                                                                                                                             "stack":  0,
+                                                                                                                                             "turn":  0,
+                                                                                                                                             "activeRound":  0,
+                                                                                                                                             "value":  0.0,
+                                                                                                                                             "limit":  0
+                                                                                                                                         }
+                                                                                                                  }
+                                                                                          },
+                                                                                          "Modular/TIMING:AfterAttack/setdata(SelfCore,6900199,1)/"
+                                                                                      ],
+                                                                "scale":  3,
+                                                                "prob":  0.5,
+                                                                "actionIndex":  -1,
+                                                                "cutsceneStart":  false
+                                                            }
+                                                        ],
+                                           "actionList":  [
+
+                                                          ],
+                                           "importanceLevel":  3,
+                                           "additionalSkillKeywordList":  [
+
+                                                                          ]
+                                       }
+                                   ],
+                     "useUnlock":  false,
+                     "isHiddenForUI":  false,
+                     "requireIDList":  [
+
+                                       ],
+                     "skillTagList":  [
+
+                                      ],
+                     "skillType":  "SKILL",
+                     "canReuse":  true
+                 },
+                 {
+                     "id":  6900201,
+                     "skillTier":  3,
+                     "skillType":  "SKILL",
+                     "textID":  6900201,
+                     "skillData":  [
+                                       {
+                                           "iconID":  "131807",
+                                           "attributeType":  "CRIMSON",
+                                           "atkType":  "SLASH",
+                                           "defType":  "ATTACK",
+                                           "targetNum":  1,
+                                           "skillTargetType":  "FRONT",
+                                           "canTeamKill":  false,
+                                           "canDuel":  true,
+                                           "canChangeTarget":  false,
+                                           "skillLevelCorrection":  5,
+                                           "specialDuelIndex":  0,
+                                           "defaultValue":  10,
+                                           "skillMotion":  "S7",
+                                           "viewType":  "ENCOUNTER",
+                                           "parryingCloseType":  "NEAR",
+                                           "abilityScriptList":  [
+                                                                     {
+                                                                         "scriptName":  "AttackDmgUpByRatioViaBuffCheckDevideByStack",
+                                                                         "buffData":  {
+                                                                                          "buffKeyword":  "DicipleLittleFinger",
+                                                                                          "target":  "",
+                                                                                          "buffOwner":  "AbnormalitySelf",
+                                                                                          "stack":  1,
+                                                                                          "turn":  0,
+                                                                                          "activeRound":  0,
+                                                                                          "value":  0.01
+                                                                                      }
+                                                                     },
+                                                                     {
+                                                                         "scriptName":  "CoinScaleAdderOnStartTurnViaBuffCheckDevideByStack",
+                                                                         "buffData":  {
+                                                                                          "buffKeyword":  "DicipleLittleFinger",
+                                                                                          "target":  "",
+                                                                                          "buffOwner":  "AbnormalitySelf",
+                                                                                          "stack":  10,
+                                                                                          "turn":  0,
+                                                                                          "value":  1
+                                                                                      }
+                                                                     },
+                                                                     {
+                                                                         "scriptName":  "EmptyBody"
+                                                                     }
+                                                                 ],
+                                           "coinList":  [
+                                                            {
+                                                                "operatorType":  "ADD",
+                                                                "grade":  2,
+                                                                "color":  "GREY",
+                                                                "scale":  3,
+                                                                "abilityScriptList":  [
+                                                                                          {
+                                                                                              "scriptName":  "SuperCoin"
+                                                                                          }
+                                                                                      ]
+                                                            },
+                                                            {
+                                                                "operatorType":  "ADD",
+                                                                "grade":  2,
+                                                                "color":  "GREY",
+                                                                "scale":  3,
+                                                                "abilityScriptList":  [
+                                                                                          {
+                                                                                              "scriptName":  "SuperCoin"
+                                                                                          }
+                                                                                      ]
+                                                            },
+                                                            {
+                                                                "operatorType":  "ADD",
+                                                                "grade":  2,
+                                                                "color":  "GREY",
+                                                                "scale":  3,
+                                                                "abilityScriptList":  [
+                                                                                          {
+                                                                                              "scriptName":  "SuperCoin"
+                                                                                          }
+                                                                                      ]
+                                                            },
+                                                            {
+                                                                "operatorType":  "ADD",
+                                                                "grade":  2,
+                                                                "color":  "GREY",
+                                                                "scale":  3,
+                                                                "abilityScriptList":  [
+                                                                                          {
+                                                                                              "scriptName":  "SuperCoin"
+                                                                                          }
+                                                                                      ]
+                                                            },
+                                                            {
+                                                                "operatorType":  "ADD",
+                                                                "grade":  2,
+                                                                "color":  "GREY",
+                                                                "scale":  3,
+                                                                "abilityScriptList":  [
+                                                                                          {
+                                                                                              "scriptName":  "SuperCoin"
+                                                                                          }
+                                                                                      ]
+                                                            }
+                                                        ]
+                                       }
+                                   ]
+                 }
+             ]
+}

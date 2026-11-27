@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1347,
+      "name": "Training Dummy",
+      "partList": [
+        {
+          "id": 1,
+          "name": "Dummy Body"
+        }
+      ]
+    }
+  ]
+}

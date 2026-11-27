@@ -1,0 +1,19 @@
+{
+  "chapterId": 2,
+  "subchapterId": 999112,
+  "nodeId": 999112,
+  "type": "STAGE_NODE",
+  "relatedData": {
+    "chapterId": 2,
+    "subchapterId": 0,
+    "nodeId": 0
+  },
+  "uiConfig": {
+    "customChapterText": "TEST",
+    "chapterTagIconType": "BATTLE",
+    "region": "p",
+    "mapAreaId": 101,
+    "timeLine": "PLAYGROUND",
+    "illustId": "story-id_E041X"
+  }
+}

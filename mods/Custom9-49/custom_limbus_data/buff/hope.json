@@ -1,0 +1,14 @@
+{
+    "list": [
+        {
+            "id": "Hope",
+            "iconId": "Breath",
+            "buffClass": "NonvolatileBuff",
+            "buffType": "Positive",
+            "canBeDespelled": true,
+            "maxStack": 5,
+            "list": [],
+            "categoryKeywordList": []
+        }
+    ]
+}

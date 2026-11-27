@@ -1,0 +1,49 @@
+﻿{
+    "list":  [
+                 {
+                     "id":  6900100,
+                     "attributeResonanceCondition":  [
+
+                                                     ],
+                     "requireIDList":  [
+                                           "Modular/TIMING:RoundStart/passivereveal(Self,6900100)",
+                                           "Modular/TIMING:WhenUse/VALUE_20:getskillid/CONTINUEIF(VALUE_20=6900101):setdata(Self,6900199,1)",
+                                           "Modular/TIMING:WhenUse/VALUE_20:getskillid/CONTINUEIF(OR,VALUE_20=133705,VALUE_20=133707):setdata(Self,6900180,1)/setdata(Self,6900181,1)",
+                                           "Modular/TIMING:RoundStart/VALUE_71:getdata(Self,6900181)/CONTINUEIF(VALUE_71\u003e0):addability(Self,MaxSpeedAdder,10,1,0)/addability(Self,MinSpeedAdder,10,1,0)/refreshspeed(Self)",
+                                           "Modular/TIMING:RoundStart/VALUE_9:getdata(Self,6900199)/CONTINUEIF(VALUE_9\u003e0):setdata(Self,6900198,3)",
+                                           "Modular/TIMING:RoundStart/VALUE_9:getdata(Self,6900199)/CONTINUEIF(VALUE_9\u003e0):healhp(Self,-75%)/healhp(Self,-999999)/passiveremove(SelfCore,6900100)",
+                                           "Modular/TIMING:RoundStart/VALUE_9:getdata(Self,6900199)/CONTINUEIF(VALUE_9=0):VALUE_8:getdata(Self,6900198)/CONTINUEIF(VALUE_8=2):VALUE_47:getpattern(SelfCore)/CONTINUEIF(OR,VALUE_47\u003c5,VALUE_47\u003e5):pattern(5)",
+                                           "Modular/TIMING:RoundStart/VALUE_9:getdata(Self,6900199)/CONTINUEIF(VALUE_9=0):VALUE_8:getdata(Self,6900198)/CONTINUEIF(VALUE_8=2):VALUE_47:getpattern(SelfCore)/CONTINUEIF(VALUE_47=5):addability(Self,MaxSpeedAdder,15,1,0)/addability(Self,MinSpeedAdder,15,1,0)/refreshspeed(Self)",
+                                           "Modular/TIMING:RoundStart/VALUE_9:getdata(Self,6900199)/CONTINUEIF(VALUE_9=0):VALUE_8:getdata(Self,6900198)/CONTINUEIF(VALUE_8\u003c2):VALUE_83:getbuff(Self,UnlockBuff_3,stack)/CONTINUEIF(VALUE_83\u003e0):VALUE_70:getdata(Self,6900180)/CONTINUEIF(VALUE_70=0):VALUE_47:getpattern(SelfCore)/CONTINUEIF(OR,VALUE_47\u003c4,VALUE_47\u003e4):pattern(4)",
+                                           "Modular/TIMING:RoundStart/VALUE_9:getdata(Self,6900199)/CONTINUEIF(VALUE_9=0):VALUE_8:getdata(Self,6900198)/CONTINUEIF(VALUE_8\u003c2):VALUE_83:getbuff(Self,UnlockBuff_3,stack)/CONTINUEIF(VALUE_83\u003e0):VALUE_70:getdata(Self,6900180)/CONTINUEIF(VALUE_70\u003e0):VALUE_93:getbuff(Self,PressureOfPrescript_2nd,stack)/CONTINUEIF(VALUE_93\u003e1):VALUE_47:getpattern(SelfCore)/CONTINUEIF(OR,VALUE_47\u003c4,VALUE_47\u003e4):pattern(4)",
+                                           "Modular/TIMING:RoundStart/VALUE_9:getdata(Self,6900199)/CONTINUEIF(VALUE_9=0):VALUE_8:getdata(Self,6900198)/CONTINUEIF(VALUE_8\u003c2):VALUE_83:getbuff(Self,UnlockBuff_3,stack)/CONTINUEIF(VALUE_83\u003e0):VALUE_70:getdata(Self,6900180)/CONTINUEIF(VALUE_70\u003e0):VALUE_93:getbuff(Self,PressureOfPrescript_2nd,stack)/CONTINUEIF(VALUE_93\u003c2):VALUE_47:getpattern(SelfCore)/CONTINUEIF(VALUE_47\u003e0):pattern(0)",
+                                           "Modular/TIMING:RoundStart/VALUE_9:getdata(Self,6900199)/CONTINUEIF(VALUE_9=0):VALUE_8:getdata(Self,6900198)/CONTINUEIF(VALUE_8\u003c2):VALUE_83:getbuff(Self,UnlockBuff_3,stack)/CONTINUEIF(VALUE_83=0):VALUE_82:getbuff(Self,UnlockBuff_2,stack)/CONTINUEIF(VALUE_82\u003e0):VALUE_92:getbuff(Self,PressureOfPrescript,stack)/CONTINUEIF(VALUE_92\u003e1):VALUE_47:getpattern(SelfCore)/CONTINUEIF(OR,VALUE_47\u003c2,VALUE_47\u003e2):pattern(2)",
+                                           "Modular/TIMING:RoundStart/VALUE_9:getdata(Self,6900199)/CONTINUEIF(VALUE_9=0):VALUE_8:getdata(Self,6900198)/CONTINUEIF(VALUE_8\u003c2):VALUE_83:getbuff(Self,UnlockBuff_3,stack)/CONTINUEIF(VALUE_83=0):VALUE_82:getbuff(Self,UnlockBuff_2,stack)/CONTINUEIF(VALUE_82\u003e0):VALUE_92:getbuff(Self,PressureOfPrescript,stack)/CONTINUEIF(VALUE_92\u003c2):VALUE_47:getpattern(SelfCore)/CONTINUEIF(VALUE_47\u003e0):pattern(0)",
+                                           "Modular/TIMING:RoundStart/VALUE_9:getdata(Self,6900199)/CONTINUEIF(VALUE_9=0):VALUE_8:getdata(Self,6900198)/CONTINUEIF(VALUE_8\u003c2):VALUE_83:getbuff(Self,UnlockBuff_3,stack)/CONTINUEIF(VALUE_83=0):VALUE_82:getbuff(Self,UnlockBuff_2,stack)/CONTINUEIF(VALUE_82=0):VALUE_47:getpattern(SelfCore)/CONTINUEIF(VALUE_47\u003e0):pattern(0)",
+                                           "Modular/TIMING:OnImmortal/VALUE_8:getdata(Self,6900198)/IF(VALUE_8\u003c3):setimmortal(1)/IF(VALUE_8\u003e2):setimmortal(0)",
+                                           "Modular/TIMING:ChangeTakeDamage/VALUE_8:getdata(Self,6900198)/CONTINUEIF(VALUE_8\u003c3):VALUE_0:gethp(Self,normal)/VALUE_1:getdmg/VALUE_2:math(VALUE_0-1)/CONTINUEIF(VALUE_1\u003eVALUE_2):setdmgtaken(VALUE_2)",
+                                           "Modular/TIMING:ChangeTakeDamage/VALUE_8:getdata(Self,6900198)/CONTINUEIF(VALUE_8=0):VALUE_0:gethp(Self,normal)/VALUE_1:getdmg/VALUE_2:math(VALUE_0-1)/CONTINUEIF(VALUE_1\u003eVALUE_2):setdata(Self,6900198,1)",
+                                           "Modular/TIMING:EndBattle/VALUE_9:getdata(Self,6900199)/CONTINUEIF(VALUE_9=0):VALUE_8:getdata(Self,6900198)/CONTINUEIF(VALUE_8=1):setdata(Self,6900198,2)/healhp(Self,0)"
+                                       ]
+                 },
+                 {
+                     "id":  6900200,
+                     "attributeResonanceCondition":  [
+
+                                                     ],
+                     "requireIDList":  [
+                                           "Modular/TIMING:RoundStart/passivereveal(Self,6900200)",
+                                           "Modular/TIMING:WhenUse/VALUE_20:getskillid/CONTINUEIF(VALUE_20=6900201):setdata(Self,6900299,1)",
+                                           "Modular/TIMING:RoundStart/VALUE_9:getdata(Self,6900299)/CONTINUEIF(VALUE_9\u003e0):setdata(Self,6900298,3)",
+                                           "Modular/TIMING:RoundStart/VALUE_9:getdata(Self,6900299)/CONTINUEIF(VALUE_9\u003e0):healhp(Self,-75%)/healhp(Self,-999999)/passiveremove(SelfCore,6900200)",
+                                           "Modular/TIMING:RoundStart/VALUE_9:getdata(Self,6900299)/CONTINUEIF(VALUE_9=0):VALUE_8:getdata(Self,6900298)/CONTINUEIF(VALUE_8\u003c2):VALUE_47:getpattern(SelfCore)/CONTINUEIF(VALUE_47=5):pattern(0)",
+                                           "Modular/TIMING:RoundStart/VALUE_9:getdata(Self,6900299)/CONTINUEIF(VALUE_9=0):VALUE_8:getdata(Self,6900298)/CONTINUEIF(VALUE_8=2):VALUE_47:getpattern(SelfCore)/CONTINUEIF(OR,VALUE_47\u003c5,VALUE_47\u003e5):pattern(5)",
+                                           "Modular/TIMING:RoundStart/VALUE_9:getdata(Self,6900299)/CONTINUEIF(VALUE_9=0):VALUE_8:getdata(Self,6900298)/CONTINUEIF(VALUE_8=2):VALUE_47:getpattern(SelfCore)/CONTINUEIF(VALUE_47=5):addability(Self,MaxSpeedAdder,15,1,0)/addability(Self,MinSpeedAdder,15,1,0)/refreshspeed(Self)",
+                                           "Modular/TIMING:OnImmortal/VALUE_8:getdata(Self,6900298)/IF(VALUE_8\u003c3):setimmortal(1)/IF(VALUE_8\u003e2):setimmortal(0)",
+                                           "Modular/TIMING:ChangeTakeDamage/VALUE_8:getdata(Self,6900298)/CONTINUEIF(VALUE_8\u003c3):VALUE_0:gethp(Self,normal)/VALUE_1:getdmg/VALUE_2:math(VALUE_0-1)/CONTINUEIF(VALUE_1\u003eVALUE_2):setdmgtaken(VALUE_2)",
+                                           "Modular/TIMING:ChangeTakeDamage/VALUE_8:getdata(Self,6900298)/CONTINUEIF(VALUE_8=0):VALUE_0:gethp(Self,normal)/VALUE_1:getdmg/VALUE_2:math(VALUE_0-1)/CONTINUEIF(VALUE_1\u003eVALUE_2):setdata(Self,6900298,1)",
+                                           "Modular/TIMING:EndBattle/VALUE_9:getdata(Self,6900299)/CONTINUEIF(VALUE_9=0):VALUE_8:getdata(Self,6900298)/CONTINUEIF(VALUE_8=1):setdata(Self,6900298,2)/healhp(Self,0)"
+                                       ]
+                 }
+             ]
+}

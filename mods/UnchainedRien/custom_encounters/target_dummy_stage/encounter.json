@@ -1,0 +1,31 @@
+{
+  "id": 999001,
+  "stageLevel": 60,
+  "recommendedLevel": 60,
+  "turnLimit": 99,
+  "staminaCost": 0,
+  "stageType": "Abnormality",
+  "isBatonPassOn": true,
+  "participantInfo": {
+    "min": 1,
+    "max": 7
+  },
+  "waveList": [
+    {
+      "battleMapInfo": {
+        "mapName": "Cp5_DrillingVessel_Outside",
+        "mapSize": 28
+      },
+      "bgmList": [
+        "Battle_Cp5_MiddleBossBattle"
+      ],
+      "unitList": [
+        {
+          "unitID": 1347,
+          "unitCount": 1,
+          "unitLevel": 60
+        }
+      ]
+    }
+  ]
+}

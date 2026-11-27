@@ -1,0 +1,91 @@
+﻿{
+    "id":  69001,
+    "stageLevel":  60,
+    "stageType":  "Abnormality",
+    "isBatonPassOn":  true,
+    "participantInfo":  {
+                            "min":  1,
+                            "max":  6
+                        },
+    "battleCameraInfo":  {
+                             "defaultPosX":  0.0,
+                             "defaultPosY":  0.0,
+                             "defaultPosZ":  40.0
+                         },
+    "waveList":  [
+                     {
+                         "battleMapInfo":  {
+                                               "mapName":  "Cp9_HouseSpidersRoooftopBurn",
+                                               "mapSize":  33.33
+                                           },
+                         "unitList":  [
+                                          {
+                                              "unitID":  69001,
+                                              "unitCount":  1,
+                                              "unitLevel":  65
+                                          },
+                                          {
+                                              "unitID":  69002,
+                                              "unitCount":  1,
+                                              "unitLevel":  65
+                                          }
+                                      ],
+                         "subUnitList":  [
+
+                                         ],
+                         "supportUnitList":  [
+
+                                             ],
+                         "assistantUnitList":  [
+
+                                               ],
+                         "bgmList":  [
+                                         "Battle_Cp9_Boss_9"
+                                     ],
+                         "allyPositionID":  177,
+                         "enemyPositionID":  176,
+                         "useUserSelection":  false,
+                         "battleCameraWaveInfo":  {
+                                                      "defaultPosX":  0.0,
+                                                      "defaultPosY":  0.0,
+                                                      "defaultPosZ":  50.0
+                                                  }
+                     }
+                 ],
+    "staminaCost":  0,
+    "recommendedLevel":  60,
+    "turnLimit":  99,
+    "questlist":  [
+
+                  ],
+    "rewardList":  [
+
+                   ],
+    "stageScriptList":  [
+
+                        ],
+    "abstainSupporterCharacterIds":  [
+
+                                     ],
+    "blockEnemyInfo":  false,
+    "forceAllyFormation":  false,
+    "hasGoldenBough":  false,
+    "hasGoldenBoughGray":  false,
+    "unlockDanteAbility":  false,
+    "lobotomyStageType":  0,
+    "libraryOfRuinaStageType":  0,
+    "isPilgrimageStage":  false,
+    "allowMaxEnemyViewCount":  0,
+    "stageClearTypeSurvived":  false,
+    "stageContinueInfo":  {
+
+                          },
+    "controlValueList":  [
+
+                         ],
+    "excludedWhenEnterBattleCharacterIds":  [
+
+                                            ],
+    "includeBoss":  1,
+    "effectiveResistCondition":  1.2
+}

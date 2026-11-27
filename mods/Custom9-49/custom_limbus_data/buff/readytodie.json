@@ -1,0 +1,13 @@
+{
+    "list": [
+        {
+            "id": "ReadyToDie",
+            "iconId": "Nail",
+            "buffClass": "NonvolatileBuff",
+            "buffType": "Neutral",
+            "canBeDespelled": false,
+            "list": [],
+            "categoryKeywordList": []
+        }
+    ]
+}

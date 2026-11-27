@@ -1,0 +1,634 @@
+﻿{
+    "list":  [
+                 {
+                     "id":  69001,
+                     "nameID":  69001,
+                     "sdPortrait":  "1325",
+                     "appearance":  "1325_Index_Disciple_NormalAppearance",
+                     "unitKeywordList":  [
+                                             "FINGER",
+                                             "SMALL"
+                                         ],
+                     "associationList":  [
+                                             "INDEX_FINGER",
+                                             "SPIDER_HOUSE"
+                                         ],
+                     "classType":  "ZAYIN",
+                     "attributeType":  "SCARLET",
+                     "startActionSlotNum":  5,
+                     "maxActionSlotNum":  5,
+                     "specialDuelRank":  3,
+                     "hp":  {
+                                "defaultStat":  474,
+                                "incrementByLevel":  15.79
+                            },
+                     "unitScriptID":  "1337",
+                     "patternID":  "PickByPattern_Abnormality",
+                     "initBuffList":  [
+
+                                      ],
+                     "abnormalityPartList":  [
+                                                 133701
+                                             ],
+                     "mp":  0,
+                     "hasMp":  true,
+                     "lowMorale":  -20,
+                     "panic":  -45,
+                     "panicType":  1072,
+                     "mentalConditionInfo":  {
+                                                 "add":  [
+                                                             {
+                                                                 "level":  1,
+                                                                 "conditionIDList":  [
+                                                                                         {
+                                                                                             "conditionID":  "OnWinDuelAsParryingCountMultiply5AndPlus10Percent"
+                                                                                         }
+                                                                                     ]
+                                                             }
+                                                         ],
+                                                 "min":  [
+                                                             {
+                                                                 "level":  1,
+                                                                 "conditionIDList":  [
+                                                                                         {
+                                                                                             "conditionID":  "OnLoseDuelAsParryingCountMultiply3AndPlus10Percent"
+                                                                                         }
+                                                                                     ]
+                                                             }
+                                                         ]
+                                             },
+                     "attributeList":  [
+                                           {
+                                               "skillId":  133701,
+                                               "number":  0
+                                           },
+                                           {
+                                               "skillId":  133702,
+                                               "number":  0
+                                           },
+                                           {
+                                               "skillId":  133703,
+                                               "number":  0
+                                           },
+                                           {
+                                               "skillId":  133704,
+                                               "number":  0
+                                           },
+                                           {
+                                               "skillId":  133705,
+                                               "number":  0
+                                           },
+                                           {
+                                               "skillId":  133706,
+                                               "number":  0
+                                           },
+                                           {
+                                               "skillId":  6900101,
+                                               "number":  0
+                                           },
+                                           {
+                                               "skillId":  133707,
+                                               "number":  0
+                                           }
+                                       ],
+                     "passiveSet":  {
+                                        "passiveIdList":  [
+                                                              133704,
+                                                              133701,
+                                                              133702,
+                                                              133703,
+                                                              133705,
+                                                              9999998,
+                                                              6900100
+                                                          ]
+                                    },
+                     "patternList":  [
+                                         {
+                                             "slotList":  [
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133703,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              },
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133702,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              },
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133701,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              }
+                                                          ]
+                                         },
+                                         {
+                                             "slotList":  [
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133703,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              },
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133702,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              },
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133701,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              }
+                                                          ]
+                                         },
+                                         {
+                                             "slotList":  [
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133704,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              }
+                                                          ]
+                                         },
+                                         {
+                                             "slotList":  [
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133703,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              },
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133702,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              },
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133701,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              }
+                                                          ]
+                                         },
+                                         {
+                                             "slotList":  [
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133705,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              }
+                                                          ]
+                                         },
+                                         {
+                                             "slotList":  [
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  6900101,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              }
+                                                          ]
+                                         }
+                                     ]
+                 },
+                 {
+                     "id":  69002,
+                     "nameID":  69002,
+                     "sdPortrait":  "1318",
+                     "appearance":  "1318_Pinky_DiscipleAppearance",
+                     "associationList":  [
+                                             "SPIDER_HOUSE"
+                                         ],
+                     "unitKeywordList":  [
+                                             "SMALL"
+                                         ],
+                     "classType":  "ZAYIN",
+                     "attributeType":  "INDIGO",
+                     "startActionSlotNum":  5,
+                     "maxActionSlotNum":  6,
+                     "specialDuelRank":  3,
+                     "hp":  {
+                                "defaultStat":  300,
+                                "incrementByLevel":  10
+                            },
+                     "unitScriptID":  "1338",
+                     "patternID":  "PickByPattern_Abnormality",
+                     "initBuffList":  [
+                                          {
+                                              "level":  1,
+                                              "list":  [
+                                                           {
+                                                               "buff":  "DicipleLittleFinger",
+                                                               "stack":  50
+                                                           }
+                                                       ]
+                                          }
+                                      ],
+                     "abnormalityPartList":  [
+                                                 133801
+                                             ],
+                     "mp":  0,
+                     "hasMp":  true,
+                     "lowMorale":  -20,
+                     "panic":  -45,
+                     "panicType":  1067,
+                     "mentalConditionInfo":  {
+                                                 "add":  [
+                                                             {
+                                                                 "level":  1,
+                                                                 "conditionIDList":  [
+                                                                                         {
+                                                                                             "conditionID":  "OnWinDuelAsParryingCountMultiply10AndPlus20Percent"
+                                                                                         }
+                                                                                     ]
+                                                             }
+                                                         ],
+                                                 "min":  [
+                                                             {
+                                                                 "level":  1,
+                                                                 "conditionIDList":  [
+                                                                                         {
+                                                                                             "conditionID":  "OnLoseDuelAsParryingCountMultiply5AndPlus10Percent"
+                                                                                         }
+                                                                                     ]
+                                                             }
+                                                         ]
+                                             },
+                     "attributeList":  [
+                                           {
+                                               "skillId":  133801,
+                                               "number":  0
+                                           },
+                                           {
+                                               "skillId":  133802,
+                                               "number":  0
+                                           },
+                                           {
+                                               "skillId":  133803,
+                                               "number":  0
+                                           },
+                                           {
+                                               "skillId":  133804,
+                                               "number":  0
+                                           },
+                                           {
+                                               "skillId":  133805,
+                                               "number":  0
+                                           },
+                                           {
+                                               "skillId":  133806,
+                                               "number":  0
+                                           },
+                                           {
+                                               "skillId":  133807,
+                                               "number":  0
+                                           },
+                                           {
+                                               "skillId":  133808,
+                                               "number":  0
+                                           },
+                                           {
+                                               "skillId":  6900201,
+                                               "number":  0
+                                           }
+                                       ],
+                     "passiveSet":  {
+                                        "passiveIdList":  [
+                                                              133802,
+                                                              133801,
+                                                              133804,
+                                                              133805,
+                                                              6900200
+                                                          ]
+                                    },
+                     "patternList":  [
+                                         {
+                                             "slotList":  [
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133805,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              },
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133806,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              },
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133801,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              }
+                                                          ]
+                                         },
+                                         {
+                                             "slotList":  [
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133803,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              },
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133805,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              },
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133802,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              }
+                                                          ]
+                                         },
+                                         {
+                                             "slotList":  [
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133803,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              },
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133804,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              },
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133801,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              }
+                                                          ]
+                                         },
+                                         {
+                                             "slotList":  [
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133807,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              },
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133804,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              },
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133802,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              }
+                                                          ]
+                                         },
+                                         {
+                                             "slotList":  [
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133803,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              },
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133804,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              },
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  133801,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              }
+                                                          ]
+                                         },
+                                         {
+                                             "slotList":  [
+                                                              {
+                                                                  "skillParentList":  [
+                                                                                          {
+                                                                                              "skillChildList":  [
+                                                                                                                     {
+                                                                                                                         "skillID":  6900201,
+                                                                                                                         "chance":  1
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                              "chance":  1
+                                                                                          }
+                                                                                      ]
+                                                              }
+                                                          ]
+                                         }
+                                     ]
+                 }
+             ]
+}
